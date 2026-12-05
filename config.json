@@ -1,3 +1,4 @@
 {
-  "net_online_pct": 0
+  "net_online_pct": 100,
+  "net_required_all": true
 }
